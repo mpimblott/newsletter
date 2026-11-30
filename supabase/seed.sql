@@ -1,0 +1,9 @@
+-- Local seed data, applied by `supabase db reset`.
+--
+-- Sign-up is disabled, so create your first user in Studio
+-- (Authentication → Add user) and then grant yourself group creation:
+--
+--   update public.profiles set can_create_groups = true
+--   where id = (select id from auth.users where email = 'you@example.com');
+--
+-- See docs/host-supabase.md.
